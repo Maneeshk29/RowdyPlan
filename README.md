@@ -1,4 +1,6 @@
 # RowdyPlan
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Last commit](https://img.shields.io/github/last-commit/Maneeshk29/RowdyPlan)
 For live job ingestion and matching setup, see the [Handshake and predictive model guide](docs/HANDSHAKE_SETUP.md).
 For Vercel project connection and deployment settings, see the [Vercel guide](docs/VERCEL_SETUP.md).
 
@@ -489,3 +491,7 @@ Rowdy is the AI personality at the center of RowdyPlan — a career coach who kn
 [RowdyHacks](https://rowdyhacks.org/) at The University of Texas at San Antonio.
 
 *Every heist starts with a plan. So does your career.*
+
+## License
+
+[MIT](LICENSE) © Maneeshkumar Lillyprabhu
